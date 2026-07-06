@@ -19,9 +19,6 @@ export default function Component({ service }) {
     return <Container service={service} error={error} />;
   }
 
-  console.log("Bookmarkdata:", bookmarkData);
-  console.log("unread:", unreadData);
-
   return (
     <Container service={service}>
       {unreadData ? <Block label="readeck.unread" value={unreadData.count} /> : <Block label="readeck.unread" />}
