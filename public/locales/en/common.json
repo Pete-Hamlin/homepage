@@ -1028,6 +1028,11 @@
         "uptime": "Uptime",
         "version": "Version"
     },
+    "linkding": {
+        "links": "Links",
+        "archived": "Archive",
+        "tags": "Tags"
+    },
     "linkwarden": {
         "links": "Links",
         "collections": "Collections",
