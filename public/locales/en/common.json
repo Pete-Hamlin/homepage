@@ -298,6 +298,12 @@
         "queued": "Queued",
         "books": "Books"
     },
+    "readeck": {
+        "bookmarks": "Bookmarks",
+        "unread": "Unread",
+        "favorites": "Favorites",
+        "highlights": "Highlights"
+    },
     "bazarr": {
         "missingEpisodes": "Missing Episodes",
         "missingMovies": "Missing Movies"
