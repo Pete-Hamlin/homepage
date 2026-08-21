@@ -75,6 +75,7 @@ You can also find a list of all available service widgets in the sidebar navigat
 - [Kopia](kopia.md)
 - [Lidarr](lidarr.md)
 - [Linkwarden](linkwarden.md)
+- [Linkding](linkding.md)
 - [Lubelogger](lubelogger.md)
 - [Mastodon](mastodon.md)
 - [Mailcow](mailcow.md)
