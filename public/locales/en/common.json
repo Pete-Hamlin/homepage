@@ -298,6 +298,12 @@
         "queued": "Queued",
         "books": "Books"
     },
+    "readeck": {
+        "bookmarks": "Bookmarks",
+        "unread": "Unread",
+        "favorites": "Favorites",
+        "highlights": "Highlights"
+    },
     "bazarr": {
         "missingEpisodes": "Missing Episodes",
         "missingMovies": "Missing Movies"
@@ -1052,6 +1058,11 @@
         "cameras": "Cameras",
         "uptime": "Uptime",
         "version": "Version"
+    },
+    "linkding": {
+        "links": "Links",
+        "archived": "Archive",
+        "tags": "Tags"
     },
     "linkwarden": {
         "links": "Links",

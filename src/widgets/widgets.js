@@ -64,6 +64,7 @@ import komga from "./komga/widget";
 import komodo from "./komodo/widget";
 import kopia from "./kopia/widget";
 import lidarr from "./lidarr/widget";
+import linkding from "./linkding/widget";
 import linkwarden from "./linkwarden/widget";
 import lubelogger from "./lubelogger/widget";
 import mailcow from "./mailcow/widget";
@@ -114,6 +115,7 @@ import qbittorrent from "./qbittorrent/widget";
 import qnap from "./qnap/widget";
 import radarr from "./radarr/widget";
 import readarr from "./readarr/widget";
+import readeck from "./readeck/widget";
 import romm from "./romm/widget";
 import rutorrent from "./rutorrent/widget";
 import sabnzbd from "./sabnzbd/widget";
@@ -227,6 +229,7 @@ const widgets = {
   komodo,
   kopia,
   lidarr,
+  linkding,
   linkwarden,
   lubelogger,
   mailcow,
@@ -279,6 +282,7 @@ const widgets = {
   qnap,
   radarr,
   readarr,
+  readeck,
   romm,
   rutorrent,
   sabnzbd,
